@@ -13,5 +13,5 @@
 
 ## 검 RPG 서버 리소스팩
 
-검 RPG 서버(SwordRPG 플러그인)용 팩은 `SwordRPGPack.zip` 이에요. 검 150자루·방어구·장신구 그림, 장비·스탯 창 배경, 정보 패널이 들어 있어요.
+검 RPG 서버(SwordRPG 플러그인)용 팩은 `SwordRPGPack.zip` 이에요. 검 150자루·방어구·장신구·뽑기권·펫 그림과 장비·스탯 창 배경이 들어 있어요.
 주소는 위와 같이 커밋 번호가 들어간 주소를 `plugins/SwordRPG/config.yml` 에 넣어요.
